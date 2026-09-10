@@ -1,9 +1,14 @@
 # JC Digital Marketing
 
-- Rebranding ID: 68b5a742d87586ead329b722
-- User ID: 68909e1bc13ecf968f5c0190
-- App name: JC Digital Marketing
-- Product name: Button Sender
+JC Digital Marketing by J&C Digital Marketing.
 
-App logo: https://api.digibulkmarketing.com/media/uploads/image/59cfd5c0-0398-4bdf-b7b1-4b58c3fb5c19.png
-![App Logo](https://api.digibulkmarketing.com/media/uploads/image/59cfd5c0-0398-4bdf-b7b1-4b58c3fb5c19.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/68b5a742d87586ead329b722/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **JC Digital Marketing** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/68b5a742d87586ead329b722/releases/latest) and reinstall.
